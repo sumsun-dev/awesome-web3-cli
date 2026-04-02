@@ -18,6 +18,7 @@ AI 코딩 에이전트(Claude Code, Cursor 등)에서 Bash를 통해 직접 실�
 - [보안 & 정적 분석](#보안--정적-분석)
 - [ZK & 프라이버시](#zk--프라이버시)
 - [데이터 & 분석](#데이터--분석)
+- [DeFi & 트레이딩](#defi--트레이딩)
 - [스토리지 & 인프라](#스토리지--인프라)
 - [크로스체인 & IBC](#크로스체인--ibc)
 - [지갑, NFT & 거버넌스](#지갑-nft--거버넌스)
@@ -128,7 +129,21 @@ AI 코딩 에이전트(Claude Code, Cursor 등)에서 Bash를 통해 직접 실�
 | [graphprotocol/graph-tooling](https://github.com/graphprotocol/graph-tooling) | ![](https://img.shields.io/github/stars/graphprotocol/graph-tooling?style=flat-square&logo=github) | `Official` | '26.03 | The Graph CLI — 서브그래프 생성/빌드/배포 |
 | [streamingfast/substreams](https://github.com/streamingfast/substreams) | ![](https://img.shields.io/github/stars/streamingfast/substreams?style=flat-square&logo=github) | `Official` | '26.03 | Substreams — 블록체인 스트리밍 데이터 엔진 CLI |
 | [duneanalytics/dune-client](https://github.com/duneanalytics/dune-client) | ![](https://img.shields.io/github/stars/duneanalytics/dune-client?style=flat-square&logo=github) | `Official` | '26.03 | Dune Analytics API 클라이언트 — 쿼리 실행/결과 조회 |
-| [coingecko/coingecko-cli](https://github.com/coingecko/coingecko-cli) | ![](https://img.shields.io/github/stars/coingecko/coingecko-cli?style=flat-square&logo=github) | `Official` | '26.03 | CoinGecko CLI — 실시간/과거 크립토 가격 데이터 |
+| [coingecko/coingecko-cli](https://github.com/coingecko/coingecko-cli) | ![](https://img.shields.io/github/stars/coingecko/coingecko-cli?style=flat-square&logo=github) | `Official` | '26.03 | CoinGecko CLI — 실시간/과거 크립토 가격 데이터, 인터랙티브 TUI |
+| [cointop-sh/cointop](https://github.com/cointop-sh/cointop) | ![](https://img.shields.io/github/stars/cointop-sh/cointop?style=flat-square&logo=github) | `Community` | '26.04 | cointop — 인터랙티브 터미널 암호화폐 가격 추적 |
+| [coinmarketcap-official/CoinMarketCap-CLI](https://github.com/coinmarketcap-official/CoinMarketCap-CLI) | ![](https://img.shields.io/github/stars/coinmarketcap-official/CoinMarketCap-CLI?style=flat-square&logo=github) | `Official` | '26.04 | CoinMarketCap CLI — 시장 데이터/히스토리/모니터링 |
+| [nansen-ai/nansen-cli](https://github.com/nansen-ai/nansen-cli) | ![](https://img.shields.io/github/stars/nansen-ai/nansen-cli?style=flat-square&logo=github) | `Official` | '26.04 | Nansen CLI — 스마트 머니 분석/온체인 데이터 조회 |
+| [DeSpread/3ridge-cli](https://github.com/DeSpread/3ridge-cli) | ![](https://img.shields.io/github/stars/DeSpread/3ridge-cli?style=flat-square&logo=github) | `Official` | '26.04 | 3ridge CLI — 캠페인/리더보드/리워드 데이터 + MCP 서버 |
+
+## DeFi & 트레이딩
+
+> DeFi 프로토콜 상호작용, 트레이딩, 스테이킹, 거버넌스 CLI.
+
+| 레포지토리 | 스타 | 유형 | 마지막 업데이트 | 설명 |
+|:-----------|------:|:----:|:---:|:------------|
+| [chrisling-dev/hyperliquid-cli](https://github.com/chrisling-dev/hyperliquid-cli) | ![](https://img.shields.io/github/stars/chrisling-dev/hyperliquid-cli?style=flat-square&logo=github) | `Community` | '26.04 | Hyperliquid DEX CLI — 고성능 저지연 트레이딩/모니터링 |
+| [lidofinance/lido-cli](https://github.com/lidofinance/lido-cli) | ![](https://img.shields.io/github/stars/lidofinance/lido-cli?style=flat-square&logo=github) | `Official` | '26.02 | Lido CLI — 리퀴드 스테이킹 프로토콜 운영 도구 |
+| [bgd-labs/aave-cli](https://github.com/bgd-labs/aave-cli) | ![](https://img.shields.io/github/stars/bgd-labs/aave-cli?style=flat-square&logo=github) | `Official` | '26.02 | Aave CLI — 거버넌스 제안 리포트 생성 |
 
 ## 스토리지 & 인프라
 
@@ -142,7 +157,8 @@ AI 코딩 에이전트(Claude Code, Cursor 등)에서 Bash를 통해 직접 실�
 | [flashbots/mev-boost](https://github.com/flashbots/mev-boost) | ![](https://img.shields.io/github/stars/flashbots/mev-boost?style=flat-square&logo=github) | `Official` | '26.03 | MEV-Boost — 밸리데이터용 MEV 블록 소싱 CLI |
 | [flashbots/rbuilder](https://github.com/flashbots/rbuilder) | ![](https://img.shields.io/github/stars/flashbots/rbuilder?style=flat-square&logo=github) | `Official` | '26.03 | rbuilder — Rust 기반 고속 MEV-Boost 블록 빌더 |
 | [NethermindEth/sedge](https://github.com/NethermindEth/sedge) | ![](https://img.shields.io/github/stars/NethermindEth/sedge?style=flat-square&logo=github) | `Official` | '26.03 | Sedge — PoS 밸리데이터/노드 원클릭 셋업 CLI |
-| [ethstaker-core/eth-docker](https://github.com/ethstaker-core/eth-docker) | ![](https://img.shields.io/github/stars/ethstaker-core/eth-docker?style=flat-square&logo=github) | `Community` | '26.03 | eth-docker — Ethereum 노드 Docker 배포 자동화 |
+| [gochain/web3](https://github.com/gochain/web3) | ![](https://img.shields.io/github/stars/gochain/web3?style=flat-square&logo=github) | `Official` | '26.03 | Web3 CLI — EVM 체인 범용 상호작용 (잔액/트랜잭션/컨트랙트) |
+| [PinataCloud/pinata-cli](https://github.com/PinataCloud/pinata-cli) | ![](https://img.shields.io/github/stars/PinataCloud/pinata-cli?style=flat-square&logo=github) | `Official` | '26.03 | Pinata CLI — IPFS 파일 업로드/핀닝 관리 |
 
 ## 크로스체인 & IBC
 
@@ -167,6 +183,7 @@ AI 코딩 에이전트(Claude Code, Cursor 등)에서 Bash를 통해 직접 실�
 | [unstoppabledomains/resolution](https://github.com/unstoppabledomains/resolution) | ![](https://img.shields.io/github/stars/unstoppabledomains/resolution?style=flat-square&logo=github) | `Official` | '26.03 | 블록체인 도메인 해석 라이브러리/CLI |
 | [FuelLabs/forc-wallet](https://github.com/FuelLabs/forc-wallet) | ![](https://img.shields.io/github/stars/FuelLabs/forc-wallet?style=flat-square&logo=github) | `Official` | '26.01 | forc-wallet — Fuel 지갑 관리 CLI 플러그인 |
 | [jup-ag/cli](https://github.com/jup-ag/cli) | ![](https://img.shields.io/github/stars/jup-ag/cli?style=flat-square&logo=github) | `Official` | '26.03 | Jupiter CLI — Solana DeFi 집계기 (Spot/Perps/Lend) |
+| [ProjectOpenSea/opensea-cli](https://github.com/ProjectOpenSea/opensea-cli) | ![](https://img.shields.io/github/stars/ProjectOpenSea/opensea-cli?style=flat-square&logo=github) | `Official` | '26.03 | OpenSea CLI — NFT 마켓플레이스 API 조회/데이터 추출 |
 
 ---
 
